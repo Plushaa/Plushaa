@@ -12,22 +12,19 @@
 
 | Проект | Что можно посмотреть |
 | --- | --- |
-| [Контур Авто](https://github.com/Plushaa/contour-auto) | Требования, модель риска, сценарии приёмки и браузерный прототип |
+| [Контур Авто](https://github.com/Plushaa/contour-auto) | BPMN AS-IS / TO-BE, UML, модель риска и прототип |
 | [Заказы интернет-магазина автозапчастей](https://github.com/Plushaa/auto-parts-order-process) | AS-IS, TO-BE, обработка исключений и расчёт потерь от повторного ввода |
-| [Городской агрегатор](https://github.com/Plushaa/city-guide-product-case) | Сегментация, конкурентный анализ, финансовая модель и PERT |
+| [Городской агрегатор](https://github.com/Plushaa/city-guide-product-case) | Сегментация, финансовая модель, PERT и три диаграммы UML |
 | [Автосервис 1С](https://github.com/Plushaa/auto-service-1c) | Поступления, услуги, складские движения, отчёты и конфигурация |
 | [Склад интернет-магазина](https://github.com/Plushaa/warehouse-project-management) | Требования, два плана внедрения (Waterfall и Scrum), бэклог и YouGile |
 | [HouseMarket](https://github.com/Plushaa/housemarket) | Навык для Codex, критерии отбора, медиана и анализ устойчивости |
 
 ## Инструменты и методы
 
-**Бизнес-анализ.** BPMN, IDEF0, UML, AS-IS / TO-BE, требования, трассируемость, сценарии приёмки.  
-**Управление проектами.** [Agile, Scrum, Waterfall и YouGile](https://github.com/Plushaa/warehouse-project-management/blob/main/docs/plans.md).
-
-**Моделирование.** [Примеры BPMN и UML](https://github.com/Plushaa/warehouse-project-management/blob/main/docs/modeling.md).
-
-**Данные и интеграции.** SQL, Excel, Python, REST API, JSON.  
-**Автоматизация.** 1С:Предприятие 8.3, инструменты CRM и OpenAI Codex.
+- **Бизнес-анализ.** BPMN, IDEF0, UML, AS-IS / TO-BE, требования, трассируемость, сценарии приёмки.
+- **Управление проектами.** Agile, Scrum, Waterfall, YouGile.
+- **Данные и интеграции.** SQL, Excel, Python, REST API, JSON.
+- **Автоматизация.** 1С:Предприятие 8.3, инструменты CRM и OpenAI Codex.
 
 ## Приложения для macOS
 
