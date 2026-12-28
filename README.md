@@ -18,6 +18,7 @@
 | [Автосервис 1С](https://github.com/Plushaa/auto-service-1c) | Поступления, услуги, складские движения, отчёты и конфигурация |
 | [Склад интернет-магазина](https://github.com/Plushaa/warehouse-project-management) | Требования, два плана внедрения (Waterfall и Scrum), бэклог и YouGile |
 | [HouseMarket](https://github.com/Plushaa/housemarket) | Навык для Codex, критерии отбора, медиана и анализ устойчивости |
+| [Lesson Pack](https://github.com/Plushaa/lesson-pack-ru) | Навык для Codex: презентация, конспекты, тетрадь и тесты из одной модели урока |
 
 ## Инструменты и методы
 
